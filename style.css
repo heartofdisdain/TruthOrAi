@@ -1,4 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&display=swap');
+
+@font-face {
+  font-family: 'Quicksilver';
+  src: url('font/quicksilver_3/Quicksilver%20Italic.ttf') format('truetype');
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
 
 :root {
   --bg: #100d18;
@@ -14,17 +22,17 @@
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--bg); color: var(--text); font-family: 'DM Sans', Arial, sans-serif; line-height: 1.7; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Instrument Sans', Arial, sans-serif; line-height: 1.7; }
 a { color: inherit; }
 p { color: var(--muted); margin-top: 0; }
-h1, h2, h3, .brand { font-family: 'Space Grotesk', sans-serif; line-height: 1.15; }
-h1 { font-size: clamp(2.8rem, 7vw, 5.8rem); letter-spacing: -.055em; margin: .2em 0; }
-h2 { font-size: clamp(1.8rem, 4vw, 2.7rem); letter-spacing: -.035em; margin: .25em 0 .55em; }
-h3 { font-size: 1.2rem; margin: .3em 0 .6em; }
+h1, h2, h3, .brand { font-family: 'Newsreader', Georgia, serif; line-height: 1.02; }
+h1 { font-size: clamp(3.4rem, 7.5vw, 6.6rem); letter-spacing: -.045em; margin: .2em 0; }
+h2 { font-size: clamp(2.1rem, 4.2vw, 3.2rem); letter-spacing: -.025em; margin: .25em 0 .55em; }
+h3 { font-size: 1.28rem; line-height: 1.18; margin: .3em 0 .6em; }
 .container { width: min(var(--max-width), calc(100% - 44px)); margin-inline: auto; }
 .site-header { position: sticky; top: 0; z-index: 20; background: rgba(16, 13, 24, .92); backdrop-filter: blur(16px); border-bottom: 1px solid var(--line); }
 .navbar { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-.brand { text-decoration: none; font-size: 1.25rem; font-weight: 700; letter-spacing: -.04em; white-space: nowrap; }
+.brand { font-family: 'Quicksilver', Georgia, serif; font-style: italic; text-decoration: none; font-size: 1.35rem; font-weight: 400; letter-spacing: -.035em; white-space: nowrap; }
 .brand span { color: var(--purple); }
 .nav-links { display: flex; gap: 30px; align-items: center; }
 .nav-links a { color: var(--muted); text-decoration: none; font-size: .92rem; font-weight: 600; transition: color .2s; }
@@ -33,7 +41,7 @@ h3 { font-size: 1.2rem; margin: .3em 0 .6em; }
 .hero-content { position: relative; z-index: 2; padding-block: 100px; max-width: var(--max-width); }
 .eyebrow { color: var(--purple); font-size: .75rem; font-weight: 700; letter-spacing: .17em; margin-bottom: 14px; }
 .hero h1 span, .page-hero h1 span { color: var(--purple); }
-.hero-tagline { color: #d9ccff; font-family: 'Space Grotesk', sans-serif; font-size: clamp(1.1rem, 2.5vw, 1.55rem); font-weight: 700; letter-spacing: .12em; margin: 0 0 20px; }
+.hero-tagline { color: #d9ccff; font-family: 'Instrument Sans', Arial, sans-serif; font-size: clamp(1rem, 2.2vw, 1.35rem); font-weight: 700; letter-spacing: .1em; margin: 0 0 20px; }
 .hero-description { max-width: 600px; font-size: 1.08rem; line-height: 1.8; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 30px; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; border-radius: 9px; padding: 12px 19px; text-decoration: none; border: 1px solid transparent; font: inherit; font-weight: 700; cursor: pointer; transition: transform .2s, background .2s; }
@@ -49,7 +57,7 @@ h3 { font-size: 1.2rem; margin: .3em 0 .6em; }
 .visual-ring { position: absolute; border: 1px solid rgba(196,181,253,.3); border-radius: 50%; box-shadow: 0 0 55px rgba(139,92,246,.1), inset 0 0 45px rgba(139,92,246,.08); }
 .ring-large { width: 310px; height: 310px; }
 .ring-small { width: 220px; height: 220px; border-color: rgba(96,165,250,.4); }
-.visual-core { width: 135px; height: 135px; display: grid; place-items: center; border-radius: 35px; transform: rotate(45deg); background: linear-gradient(135deg, #8b5cf6, #334c9b); box-shadow: 0 0 80px rgba(139,92,246,.5); font: 700 2.5rem 'Space Grotesk'; }
+.visual-core { width: 135px; height: 135px; display: grid; place-items: center; border-radius: 35px; transform: rotate(45deg); background: linear-gradient(135deg, #8b5cf6, #334c9b); box-shadow: 0 0 80px rgba(139,92,246,.5); font: 700 2.7rem 'Newsreader', Georgia, serif; }
 .visual-core span { color: #d9ccff; }
 .floating-label { position: absolute; padding: 8px 13px; border: 1px solid rgba(196,181,253,.3); background: rgba(25,20,38,.85); border-radius: 7px; color: #d9ccff; font-size: .65rem; font-weight: 700; letter-spacing: .12em; }
 .label-top { top: 25px; right: 4px; }
@@ -73,7 +81,7 @@ h3 { font-size: 1.2rem; margin: .3em 0 .6em; }
 .text-link b { margin-left: 8px; }
 .objective-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 30px; }
 .objective-list > div { display: flex; gap: 17px; align-items: flex-start; padding: 20px 0; border-bottom: 1px solid var(--line); }
-.objective-list span, .numbered-list > div > span { color: var(--purple); font: 700 1.1rem 'Space Grotesk'; }
+.objective-list span, .numbered-list > div > span { color: var(--purple); font: 700 1.15rem 'Instrument Sans', Arial, sans-serif; }
 .objective-list p { margin: 0; }
 .page-hero { padding: 100px 0 90px; background: radial-gradient(ellipse at 85% 20%, rgba(139,92,246,.23), transparent 38%), linear-gradient(110deg, #171126, #111321); border-bottom: 1px solid var(--line); }
 .page-hero h1 { font-size: clamp(2.8rem, 6vw, 4.7rem); }
@@ -99,7 +107,7 @@ tr:last-child td { border-bottom: 0; }
 .closing-banner .button { margin-top: 12px; }
 .steps-list { display: grid; gap: 0; }
 .step-item { display: flex; gap: 24px; padding: 23px 0; border-bottom: 1px solid var(--line); }
-.step-item > span { min-width: 48px; height: 48px; display: grid; place-items: center; border: 1px solid rgba(167,139,250,.35); border-radius: 12px; color: var(--purple); font: 700 1.1rem 'Space Grotesk'; }
+.step-item > span { min-width: 48px; height: 48px; display: grid; place-items: center; border: 1px solid rgba(167,139,250,.35); border-radius: 12px; color: var(--purple); font: 700 1.1rem 'Instrument Sans', Arial, sans-serif; }
 .step-item h3, .step-item p { margin: 0; }
 .step-item div { flex: 1; }
 .check-list { padding-left: 22px; color: var(--muted); }
