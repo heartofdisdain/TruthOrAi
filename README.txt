@@ -15,9 +15,3 @@ HOW TO RUN
 2. Open the TRUTH-OR-AI folder in Visual Studio Code.
 3. Open index.html in a browser, or use the Live Server extension.
 4. Use the navigation bar to visit all three pages.
-
-IMPORTANT
-- All three HTML pages link to the same external style.css.
-- The homepage hero uses a local background image with a dark CSS overlay to keep text readable.
-- Internet access is needed for the optional Google Fonts import and external reference links.
-- Review all source details and links before submission. Add image credits if you later include externally sourced images.
