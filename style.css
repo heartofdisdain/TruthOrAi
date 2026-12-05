@@ -82,6 +82,9 @@ h3 { font-size: 1.28rem; line-height: 1.18; margin: .3em 0 .6em; }
 .understanding-page .button-primary { background: linear-gradient(110deg, #56aa76, #3d855d); box-shadow: 0 8px 30px rgba(72,157,98,.22); }
 .understanding-page .closing-banner { border-color: rgba(167,230,189,.25); background: radial-gradient(ellipse at 90% 10%, rgba(84,173,111,.2), transparent 45%), var(--surface); }
 .understanding-page .site-footer { background: #0c130f; }
+.understanding-page th { color: var(--purple); }
+.understanding-page .small-note, .understanding-page .copyright { color: var(--muted); }
+.understanding-page .footer-project strong { color: var(--purple); }
 .page-hero.illustrated-page-hero { padding-block: 70px; }
 .illustrated-page-hero .container { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, .95fr); align-items: center; gap: 48px; }
 .illustrated-page-hero-image { display: block; width: 100%; max-height: 340px; object-fit: cover; border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 18px 48px rgba(0,0,0,.28); }
